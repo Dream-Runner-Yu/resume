@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的个人简历</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:#f5f5f7;color:#1f2933;line-height:1.6;padding:24px}
+.page{max-width:960px;margin:0 auto;background:#fff;border-radius:12px;padding:32px 28px 36px;box-shadow:0 18px 45px rgba(15,23,42,.12)}
+.header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-bottom:20px;border-bottom:1px solid #e5e7eb;margin-bottom:22px}
+.title-block{flex:1 1 220px}
+.name{font-size:30px;font-weight:700;letter-spacing:.03em;margin-bottom:4px}
+.position{font-size:15px;color:#4b5563;margin-bottom:6px}
+.summary{font-size:14px;color:#374151;margin-top:4px}
+.contact{flex:1 1 200px;font-size:13px;color:#4b5563;display:flex;flex-direction:column;gap:2px;align-items:flex-end}
+.contact a{color:#2563eb;text-decoration:none}
+.contact a:hover{text-decoration:underline}
+.section{margin-bottom:18px}
+.section-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.section-title{font-size:16px;font-weight:600;color:#111827;letter-spacing:.06em;text-transform:uppercase}
+.section-line{flex:1;height:1px;background:linear-gradient(to right,#e5e7eb,transparent);margin-left:10px}
+.tag-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tag{font-size:11px;padding:3px 8px;border-radius:999px;background:#eef2ff;color:#3730a3}
+.two-col{display:grid;grid-template-columns:2.1fr 1.2fr;gap:18px}
+.item{margin-bottom:10px}
+.item-main{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.item-left{flex:1}
+.item-title{font-size:14px;font-weight:600;color:#111827}
+.item-sub{font-size:13px;color:#4b5563;margin-top:1px}
+.item-right{font-size:12px;color:#6b7280;white-space:nowrap}
+.item-desc{font-size:13px;color:#374151;margin-top:4px}
+.item-desc ul{margin-left:18px;margin-top:2px}
+.item-desc li{margin-bottom:2px}
+.skill-group{margin-bottom:6px}
+.skill-name{font-size:13px;font-weight:600;color:#111827;margin-bottom:2px}
+.skill-items{font-size:13px;color:#374151}
+.pill{display:inline-block;font-size:11px;border-radius:999px;border:1px solid #e5e7eb;padding:2px 8px;margin:2px 4px 0 0;color:#4b5563}
+.projects .item-title{display:flex;align-items:center;gap:6px}
+.badge{font-size:11px;padding:2px 6px;border-radius:999px;background:#ecfdf3;color:#15803d}
+.footer{margin-top:10px;padding-top:8px;border-top:1px solid #f3f4f6;font-size:11px;color:#9ca3af;text-align:center}
+ .doc-link{font-size:13px;margin-top:6px}
+ .doc-link a{color:#2563eb;text-decoration:none}
+ .doc-link a:hover{text-decoration:underline}
+@media (max-width:768px){
+body{padding:12px}
+.page{padding:20px 16px 24px}
+.header{flex-direction:column;align-items:flex-start}
+.contact{align-items:flex-start}
+.two-col{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<main class="page">
+<header class="header">
+<div class="title-block">
+<div class="name">余鹏程</div>
+<div class="position">算法工程师 / 具身智能 · MLOps</div>
+<p class="summary">北京工业大学控制科学与工程硕士，具备多年的算法与工程经验，专注具身智能、推荐系统与云原生 MLOps 平台建设，能独立完成从数据到上线的全流程闭环。</p>
+</div>
+<div class="contact">
+<div>📍 北京（可远程）</div>
+<div>📞 188-1061-9593</div>
+<div>✉️ <a href="mailto:1214639475@qq.com">1214639475@qq.com</a></div>
+<div>微信: ypc18810619593</div>
+<div>GitHub: <a href="https://github.com/Dream-Runner-Yu" target="_blank">github.com/Dream-Runner-Yu</a></div>
+</div>
+</header>
+<section class="section">
+<div class="section-header">
+<h2 class="section-title">技能概览</h2>
+<div class="section-line"></div>
+</div>
+<div class="tag-list">
+<span class="tag">机器学习 / 深度学习</span>
+<span class="tag">具身智能 · VLA / VLM</span>
+<span class="tag">Pytorch / Python</span>
+<span class="tag">大数据 · Ray 分布式</span>
+<span class="tag">Kubernetes / Docker</span>
+<span class="tag">Airflow · MLOps 平台</span>
+</div>
+</section>
+<section class="section two-col">
+<div>
+<div class="section-header">
+<h2 class="section-title">工作经验</h2>
+<div class="section-line"></div>
+</div>
+<article class="item">
+<div class="item-main">
+<div class="item-left">
+<div class="item-title">算法工程师</div>
+<div class="item-sub">具脑磐石 / 华为（云计算）</div>
+</div>
+<div class="item-right">2022.06 – 至今 · 北京</div>
+</div>
+<div class="item-desc">
+<ul>
+<li>在具脑磐石负责多工序复杂任务规划与调度平台，围绕长程具身任务构建闭环 Agent 系统。</li>
+<li>基于微调后的 VLM/VLA（如 LeRobot、ACT、OpenPI）完成高层指令到子任务序列的拆解与执行，并设计具备自愈能力的视觉反馈机制。</li>
+<li>在华为参与云上 AI 平台的算法开发与工程化落地，服务多条内部业务线。</li>
+<li>基于 Ray 搭建大规模分布式训练与数据处理框架，支撑海量金融 Tick 数据与具身轨迹数据的并行计算。</li>
+<li>结合 Airflow + K8s 搭建统一 MLOps 流水线，打通从训练到部署的自动化流程。</li>
+</ul>
+</div>
+</article>
+<article class="item">
+<div class="item-main">
+<div class="item-left">
+<div class="item-title">算法工程师</div>
+<div class="item-sub">百威有限公司（BuTech）</div>
+</div>
+<div class="item-right">2021.06 – 2022.06</div>
+</div>
+<div class="item-desc">
+<ul>
+<li>负责售点推荐与用户评论分析相关算法的设计与落地。</li>
+<li>构建推荐系统召回与排序模块，提升线下销售拜访效率。</li>
+<li>利用基于 BERT 的情感分析模型挖掘用户反馈，支持产品改良与渠道优化。</li>
+</ul>
+</div>
+</article>
+<article class="item">
+<div class="item-main">
+<div class="item-left">
+<div class="item-title">算法工程师（实习）</div>
+<div class="item-sub">中国船舶集团</div>
+</div>
+<div class="item-right">2020.04 – 2020.10</div>
+</div>
+<div class="item-desc">
+<ul>
+<li>参与海上船舶识别项目，负责深度学习模型训练与评估。</li>
+<li>将模型容器化部署到线上环境，提升识别系统的可维护性与扩展性。</li>
+</ul>
+</div>
+</article>
+</div>
+<div>
+<div class="section-header">
+<h2 class="section-title">技能详情</h2>
+<div class="section-line"></div>
+</div>
+<div class="skill-group">
+<div class="skill-name">机器学习与深度学习</div>
+<div class="skill-items">机器学习、深度学习理论扎实，熟练使用 Pytorch 进行模型构建与训练。</div>
+</div>
+<div class="skill-group">
+<div class="skill-name">具身智能与多模态</div>
+<div class="skill-items">熟悉具身智能与多模态（VLA/VLM），有基于 LeRobot、ACT、OpenPI 的模型微调及任务规划经验。</div>
+</div>
+<div class="skill-group">
+<div class="skill-name">大数据与分布式计算</div>
+<div class="skill-items">精通 Ray 分布式框架与 Pandas/NumPy 向量化处理，具备大规模数据的特征工程与计算经验。</div>
+</div>
+<div class="skill-group">
+<div class="skill-name">云原生与 MLOps</div>
+<div class="skill-items">熟练使用 Kubernetes、Docker、Airflow 等搭建 MLOps 流水线，支持模型训练、评估与部署闭环。</div>
+</div>
+<div class="section-header" style="margin-top:14px">
+<h2 class="section-title">教育背景</h2>
+<div class="section-line"></div>
+</div>
+<article class="item">
+<div class="item-main">
+<div class="item-left">
+<div class="item-title">控制科学与工程 · 硕士</div>
+<div class="item-sub">北京工业大学 · 机器人与人工智能研究所</div>
+</div>
+<div class="item-right">2018.09 – 2021.07</div>
+</div>
+</article>
+<article class="item">
+<div class="item-main">
+<div class="item-left">
+<div class="item-title">自动化 · 本科</div>
+<div class="item-sub">南阳理工学院</div>
+</div>
+<div class="item-right">2014.09 – 2018.07</div>
+</div>
+</article>
+</div>
+</section>
+<section class="section">
+<div class="section-header">
+<h2 class="section-title">论文与专利</h2>
+<div class="section-line"></div>
+</div>
+<div class="item-desc">
+<ul>
+<li>论文：The loop closure detection algorithm based on bag of semantic word for robot navigation, ICIBA 2020.</li>
+<li>论文：基于注意力和长短时记忆网络的视觉里程计，北工大学报，2021。</li>
+<li>专利：基于深度学习与词袋模型的闭环检测方法。</li>
+</ul>
+</div>
+</section>
+<section class="section projects">
+<div class="section-header">
+<h2 class="section-title">项目经历</h2>
+<div class="section-line"></div>
+</div>
+<article class="item">
+<div class="item-main">
+<div class="item-left">
+<div class="item-title">
+POC 推荐（线下售点推荐系统）
+</div>
+<div class="item-sub">推荐系统 · LightGBM 排序 · 实时召回</div>
+</div>
+<div class="item-right"></div>
+</div>
+<div class="item-desc">
+<ul>
+<li>项目名称：POC 推荐。</li>
+<li>项目描述：根据客户端的实时信息，推荐周边具有潜在商业价值的线下售点。</li>
+<li>项目职责：构建推荐系统的召回模块，并利用 LightGBM 对召回数据进行排序。</li>
+<li>项目业绩：从 0 到 1 实现项目上线与维护，提高线下销售的拜访效率。</li>
+</ul>
+</div>
+</article>
+<article class="item">
+<div class="item-main">
+<div class="item-left">
+<div class="item-title">舆情监控（用户评论情感分析）</div>
+<div class="item-sub">NLP · BERT 迁移学习 · 情感分析</div>
+</div>
+<div class="item-right"></div>
+</div>
+<div class="item-desc">
+<ul>
+<li>项目名称：舆情监控。</li>
+<li>项目描述：基于电商平台提供的用户评论数据，构建舆情监控与分析系统。</li>
+<li>项目职责：清洗评论数据，并利用基于 BERT 模型的迁移学习完成情感分析。</li>
+<li>项目业绩：将识别准确率提高 2.7%，支撑产品改良与线上用户体验优化。</li>
+</ul>
+</div>
+</article>
+<article class="item">
+<div class="item-main">
+<div class="item-left">
+<div class="item-title">海上船舶识别</div>
+<div class="item-sub">图像识别 · 深度学习 · 模型部署</div>
+</div>
+<div class="item-right">2020.04 – 2020.10 · 中国船舶集团 · 算法工程师（实习）</div>
+</div>
+<div class="item-desc">
+<ul>
+<li>项目名称：海上船舶识别。</li>
+<li>项目职责：利用深度学习构建海上船舶识别模型，并容器化部署到线上。</li>
+<li>项目业绩：基于 ImageNet 预训练模型和数据增强，将识别准确率提升约 3.2%。</li>
+</ul>
+</div>
+</article>
+</section>
+<section class="section">
+<div class="section-header">
+<h2 class="section-title">荣誉与证书</h2>
+<div class="section-line"></div>
+</div>
+<div class="item-desc">
+<span class="pill">计算机三级</span>
+<span class="pill">英语六级</span>
+<span class="pill">北京工业大学研究生科技基金</span>
+<span class="pill">国家励志奖学金</span>
+<span class="pill">单项奖学金</span>
+<span class="pill">电子设计竞赛一等奖</span>
+<span class="pill">智能车恩智浦杯二等奖</span>
+</div>
+</section>
+<section class="section">
+<div class="section-header">
+<h2 class="section-title">自我评价</h2>
+<div class="section-line"></div>
+</div>
+<div class="item-desc">
+<p>热爱技术，关注算法与工程落地，具备良好的学习能力和自驱力，能在压力环境下保持稳定输出。</p>
+</div>
+</section>
+<section class="section">
+<div class="section-header">
+<h2 class="section-title">兴趣爱好</h2>
+<div class="section-line"></div>
+</div>
+<div class="item-desc">
+<p>羽毛球、跑步等运动类活动，保持良好体能与工作状态。</p>
+</div>
+</section>
+<section class="section">
+<div class="section-header">
+<h2 class="section-title">相关文档</h2>
+<div class="section-line"></div>
+</div>
+<div class="item-desc doc-link">
+<p>点击这里查看或下载 Jack 文档：<a href="jack.docx" target="_blank" rel="noopener noreferrer">jack.docx</a></p>
+</div>
+</section>
+<footer class="footer">
+最后更新时间：2026-01 · 本页面可直接托管到 GitHub Pages
+</footer>
+</main>
+</body>
+</html>
